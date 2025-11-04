@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Samuel Galloway - Business Student Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>Samuel Galloway</h2>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link active" data-tab="home">
+                        <i class="fas fa-home"></i>
+                        <span>Home</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#hobbies" class="nav-link" data-tab="hobbies">
+                        <i class="fas fa-heart"></i>
+                        <span>Hobbies</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#discover" class="nav-link" data-tab="discover">
+                        <i class="fas fa-university"></i>
+                        <span>Discover</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#resume" class="nav-link" data-tab="resume">
+                        <i class="fas fa-file-alt"></i>
+                        <span>Resume</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#career" class="nav-link" data-tab="career">
+                        <i class="fas fa-briefcase"></i>
+                        <span>Career Interests</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#game" class="nav-link" data-tab="game">
+                        <i class="fas fa-gamepad"></i>
+                        <span>Interactive Game</span>
+                    </a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <!-- Home Section -->
+        <section id="home" class="tab-content active">
+            <div class="container">
+                <div class="hero-section">
+                    <div class="hero-content">
+                        <div class="profile-image">
+                            <img  alt="Samuel Galloway" class="profile-img">
+                        </div>
+                        <div class="hero-text">
+                            <h1>Samuel Galloway</h1>
+                            <h2>Business & Entrepreneurship Student</h2>
+                            <p class="hero-description">
+                                Highly motivated business student at the University of Minnesota-Duluth seeking 
+                                opportunities in sales, business management, and entrepreneurship. Passionate about 
+                                building relationships, leading teams, and creating innovative solutions.
+                            </p>
+                            <div class="hero-stats">
+                                <div class="stat">
+                                    <span class="stat-number">2028</span>
+                                    <span class="stat-label">Graduation</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat-number">$15K+</span>
+                                    <span class="stat-label">Sales Revenue</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat-number">5+</span>
+                                    <span class="stat-label">Years Experience</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Welcome Video Section -->
+                <div class="welcome-video-section">
+                    <h2>Welcome Video</h2>
+                    <div class="video-container">
+                        <video controls poster="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=600&h=400&fit=crop&crop=face">
+                            <source src="welcome-video.mp4" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+                        <p class="video-description">Get to know me better through this short introduction!</p>
+                    </div>
+                </div>
+
+                <!-- Two Hobby Summaries -->
+                <div class="hobbies-preview">
+                    <h2>My Passions</h2>
+                    <div class="hobbies-grid">
+                        <div class="hobby-card">
+                            <img src="https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?w=400&h=300&fit=crop" alt="Mountain Biking" class="hobby-image">
+                            <div class="hobby-content">
+                                <h3>Mountain Biking</h3>
+                                <p>As an officer of Mountain Bikers of UMD, I organize events and races while exploring the beautiful trails around Duluth. This sport combines my love for adventure with leadership opportunities.</p>
+                            </div>
+                        </div>
+                        <div class="hobby-card">
+                            <img src="https://images.unsplash.com/photo-1551698618-1dfe5d97d256?w=400&h=300&fit=crop" alt="Powersports" class="hobby-image">
+                            <div class="hobby-content">
+                                <h3>Powersports Equipment</h3>
+                                <p>I buy, repair, and sell powersports equipment, generating over $15,000 in profit. This entrepreneurial venture has taught me valuable negotiation and mechanical skills.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Hobbies Section -->
+        <section id="hobbies" class="tab-content">
+            <div class="container">
+                <h2 class="section-title">My Hobbies & Interests</h2>
+                <div class="hobbies-content">
+                    <div class="hobby-detail">
+                        <div class="hobby-images">
+                            <img src="https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?w=400&h=300&fit=crop" alt="Mountain Biking Trail" class="hobby-main-image">
+                            <div class="hobby-gallery">
+                                <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=200&h=150&fit=crop" alt="Bike Race" class="gallery-image">
+                                <img src="https://images.unsplash.com/photo-1544197150-b99a580bb7a8?w=200&h=150&fit=crop" alt="Mountain Trail" class="gallery-image">
+                            </div>
+                        </div>
+                        <div class="hobby-description">
+                            <h3>Mountain Biking</h3>
+                            <p>Mountain biking has been a central part of my life for years. As an officer of Mountain Bikers of UMD, I've had the incredible opportunity to lead and organize events that bring our community together. This sport has taught me the importance of perseverance, teamwork, and pushing beyond my comfort zone.</p>
+                            <p>Through my leadership role, I've secured funding from local companies, planned up to three events per week, and organized sponsored races. These experiences have strengthened my organizational skills and ability to work with diverse groups of people.</p>
+                            <p>What makes mountain biking special to me is the combination of physical challenge and mental focus. Each trail presents unique obstacles that require quick thinking and problem-solving - skills that translate directly to my business studies and career goals.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="hobby-detail">
+                        <div class="hobby-images">
+                            <img src="https://images.unsplash.com/photo-1551698618-1dfe5d97d256?w=400&h=300&fit=crop" alt="Powersports Equipment" class="hobby-main-image">
+                            <div class="hobby-gallery">
+                                <img src="https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?w=200&h=150&fit=crop" alt="Motorcycle" class="gallery-image">
+                                <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=200&h=150&fit=crop" alt="ATV" class="gallery-image">
+                            </div>
+                        </div>
+                        <div class="hobby-description">
+                            <h3>Powersports Equipment Business</h3>
+                            <p>What started as a personal interest in powersports equipment has evolved into a successful entrepreneurial venture. Since September 2020, I've been buying, repairing, and selling a wide variety of powersports equipment, generating over $15,000 in gross profit.</p>
+                            <p>This business has been instrumental in developing my negotiation skills and understanding of market dynamics. I've learned to assess equipment value, identify repair needs, and communicate effectively with clients. The mechanical skills I've gained through refurbishing equipment have also given me hands-on problem-solving experience.</p>
+                            <p>This venture is important to me because it demonstrates my entrepreneurial spirit and ability to identify opportunities. It's taught me the fundamentals of business operations, customer relations, and financial management - all crucial skills for my future career in business.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="hobby-detail">
+                        <div class="hobby-images">
+                            <img src="https://images.unsplash.com/photo-1544197150-b99a580bb7a8?w=400&h=300&fit=crop" alt="Skiing" class="hobby-main-image">
+                            <div class="hobby-gallery">
+                                <img src="https://images.unsplash.com/photo-1551698618-1dfe5d97d256?w=200&h=150&fit=crop" alt="Ski Lesson" class="gallery-image">
+                                <img src="https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?w=200&h=150&fit=crop" alt="Ski Slope" class="gallery-image">
+                            </div>
+                        </div>
+                        <div class="hobby-description">
+                            <h3>Ski Instruction</h3>
+                            <p>Working as a ski instructor at Hyland Hills from December 2022 to March 2023 was a transformative experience that combined my love for skiing with my passion for teaching and mentoring others.</p>
+                            <p>Teaching ski lessons to both children and adults taught me valuable communication and leadership skills. I learned to adapt my teaching style to different learning preferences and create engaging, safe lesson plans that encouraged student growth.</p>
+                            <p>This role was important to me because it allowed me to give back to the skiing community while developing skills in patience, encouragement, and positive reinforcement. The experience of helping students overcome challenges and build confidence has shaped my approach to leadership and teamwork.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Discover Section -->
+        <section id="discover" class="tab-content">
+            <div class="container">
+                <h2 class="section-title">Discover UMD & Duluth</h2>
+                <div class="discover-content">
+                    <div class="discover-section">
+                        <h3>Why I Chose University of Minnesota Duluth</h3>
+                        <p>I chose UMD because of its strong business program and the unique opportunities it offers in the beautiful setting of Duluth. The Labovitz School of Business and Economics provides excellent resources for entrepreneurship and business development, which aligns perfectly with my career goals.</p>
+                        <p>The smaller class sizes at UMD allow for more personalized attention and meaningful relationships with professors. This environment has been crucial for my academic success and has given me opportunities to engage in leadership roles like my position as an officer of Mountain Bikers of UMD.</p>
+                        <p>UMD's location in Duluth also provides access to a vibrant business community and internship opportunities that wouldn't be available in larger metropolitan areas. The university's commitment to hands-on learning and real-world experience has been instrumental in my development as a business student.</p>
+                    </div>
+                    
+                    <div class="discover-section">
+                        <h3>What I Love About Duluth</h3>
+                        <div class="duluth-features">
+                            <div class="feature-card">
+                                <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=300&h=200&fit=crop" alt="Lake Superior" class="feature-image">
+                                <h4>Natural Beauty</h4>
+                                <p>Duluth's location on Lake Superior provides incredible natural beauty and outdoor recreation opportunities. The lake, forests, and trails offer endless opportunities for adventure and inspiration.</p>
+                        </div>
+                            <div class="feature-card">
+                                <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=300&h=200&fit=crop" alt="Duluth Community" class="feature-image">
+                                <h4>Community Spirit</h4>
+                                <p>The tight-knit community in Duluth creates a supportive environment for students and young professionals. Local businesses are eager to work with students and provide valuable networking opportunities.</p>
+                            </div>
+                            <div class="feature-card">
+                                <img src="https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?w=300&h=200&fit=crop" alt="Outdoor Activities" class="feature-image">
+                                <h4>Outdoor Activities</h4>
+                                <p>From mountain biking to skiing, Duluth offers year-round outdoor activities that align perfectly with my interests. The city's commitment to outdoor recreation has made it an ideal place for me to pursue both my academic and personal passions.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="discover-section">
+                        <h3>UMD Marketing Video</h3>
+                        <div class="video-container">
+                            <video controls class="umd-video">
+                                <source src="umd-marketing-video.mp4" type="video/mp4">
+                                Your browser does not support the video tag.
+                            </video>
+                            <p class="video-description">30-second UMD marketing video showcasing the university's strengths and opportunities.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="discover-section">
+                        <h3>Personal Campus Highlights</h3>
+                        <div class="campus-highlights">
+                            <div class="highlight-item">
+                                <h4>Labovitz School of Business</h4>
+                                <p>The state-of-the-art business school facilities provide an excellent learning environment with modern classrooms, study spaces, and technology resources.</p>
+                        </div>
+                            <div class="highlight-item">
+                                <h4>Student Organizations</h4>
+                                <p>My involvement with Mountain Bikers of UMD has connected me with like-minded students and provided leadership opportunities that have enhanced my college experience.</p>
+                            </div>
+                            <div class="highlight-item">
+                                <h4>Campus Events</h4>
+                                <p>UMD hosts numerous events throughout the year that bring the campus community together, from academic conferences to recreational activities.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Resume Section -->
+        <section id="resume" class="tab-content">
+            <div class="container">
+                <h2 class="section-title">Resume</h2>
+                <div class="resume-content">
+                    <div class="resume-header">
+                        <h1>Samuel Galloway</h1>
+                        <div class="contact-info">
+                            <p>(612) 360-1595 | Gallo190@d.umn.edu | Plymouth, MN</p>
+                                </div>
+                        <div class="download-section">
+                            <a href="samuel-galloway-resume.pdf" class="download-btn" download>
+                                <i class="fas fa-download"></i> Download PDF Resume
+                            </a>
+                                </div>
+                            </div>
+                    
+                    <div class="resume-section">
+                        <h3>Objective</h3>
+                        <p>Highly motivated business student at the University of Minnesota-Duluth seeking a summer internship in sales, business management or related field.</p>
+                                </div>
+                    
+                    <div class="resume-section">
+                        <h3>Education</h3>
+                        <div class="education-item">
+                            <h4>University of Minnesota Duluth - Labovitz School of Business and Economics</h4>
+                            <p><strong>Expected Graduation:</strong> Spring 2028 | <strong>Major:</strong> Business and Entrepreneurship</p>
+                            </div>
+                        <div class="education-item">
+                            <h4>Wayzata High School - Plymouth, MN</h4>
+                            <p><strong>Graduated:</strong> 2024</p>
+                        </div>
+                    </div>
+                    
+                    <div class="resume-section">
+                        <h3>Relevant Experience</h3>
+                        <div class="experience-item">
+                            <h4>True North Ventures - Spring Park, MN</h4>
+                            <p><strong>Lead Carpenter</strong> | May 2023 - August 2025</p>
+                            <ul>
+                                <li>Conducted table showings and sales presentations for high-value items, demonstrating strong communication and sales skills</li>
+                                <li>Crafted custom wooden shuffleboard tables, demonstrating meticulous attention to detail and precise measurements</li>
+                                <li>Proficiently operated a wide range of equipment and tools, ensuring efficient project completion while adhering to safety protocols</li>
+                                <li>Managed daily shop operations, ensuring a smooth workflow and on-time project progression</li>
+                                <li>Oversaw work area preparation and ensured building materials were available for upcoming orders</li>
+                                <li>Trained and mentored new employees, fostering a collaborative and productive environment</li>
+                            </ul>
+                                </div>
+                        
+                        <div class="experience-item">
+                            <h4>Self-Employed - Powersports Equipment Reseller</h4>
+                            <p><strong>September 2020 - Current</strong></p>
+                            <ul>
+                                <li>Bought, repaired, and sold a wide variety of powersports equipment, generating over $15,000 in gross profit</li>
+                                <li>Developed strong negotiation skills and successfully coordinated sales with clients</li>
+                                <li>Applied mechanical skills to refurbish equipment</li>
+                            </ul>
+                            </div>
+                        
+                        <div class="experience-item">
+                            <h4>Ski Instructor - Hyland Hills in Bloomington, MN</h4>
+                            <p><strong>Ski Instructor</strong> | December 2022 - March 2023</p>
+                            <ul>
+                                <li>Taught ski lessons to small groups of children and adults</li>
+                                <li>Planned and coordinated engaging and safe lesson plans to encourage student growth and skill development</li>
+                                <li>Fostered a positive and encouraging atmosphere, mentoring students to improve their confidence and abilities</li>
+                            </ul>
+                                </div>
+                            </div>
+                    
+                    <div class="resume-section">
+                        <h3>Leadership & Activities</h3>
+                        <div class="leadership-item">
+                            <h4>Officer of Mountain Bikers of UMD - University of Minnesota Duluth</h4>
+                            <ul>
+                                <li>Secured funding from local companies to support club activities</li>
+                                <li>Planned and coordinated up to three engaging and safe events per week</li>
+                                <li>Organized a sponsored race, managing logistics and participant coordination</li>
+                            </ul>
+                                </div>
+                        
+                        <div class="leadership-item">
+                            <h4>Wayzata High School Bike Team - Team Captain (2023-24)</h4>
+                            <ul>
+                                <li>Coordinated with coaches and students to ensure smooth planning of practices and race day events</li>
+                                <li>Mentored and encouraged student athletes, fostering a supportive team environment</li>
+                            </ul>
+                                </div>
+                            </div>
+                    
+                    <div class="resume-section">
+                        <h3>Volunteer Experience</h3>
+                        <div class="volunteer-item">
+                            <h4>Free Bikes 4 Kidz</h4>
+                            <p><strong>2022 - Current</strong></p>
+                        </div>
+                    </div>
+                    
+                    <div class="resume-section">
+                        <h3>Skills</h3>
+                        <div class="skills-list">
+                            <div class="skill-category">
+                                <h4>Business & Sales:</h4>
+                                <p>Customer Relations, Negotiation</p>
+                            </div>
+                            <div class="skill-category">
+                                <h4>Soft Skills:</h4>
+                                <p>Leadership, Teamwork, Communication, Problem-Solving</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Career Interests Section -->
+        <section id="career" class="tab-content">
+            <div class="container">
+                <h2 class="section-title">Career Interests</h2>
+                <div class="career-content">
+                    <div class="company-interest">
+                        <div class="company-header">
+                            <h3>Target Corporation</h3>
+                            <div class="company-contact">
+                                <p><strong>Address:</strong> 1000 Nicollet Mall, Minneapolis, MN 55403</p>
+                                <p><strong>Phone:</strong> (612) 304-6073</p>
+                                <p><strong>Website:</strong> <a href="https://corporate.target.com" target="_blank">corporate.target.com</a></p>
+                                <p><strong>Email:</strong> careers@target.com</p>
+                            </div>
+                        </div>
+                        <div class="interest-details">
+                            <h4>Why I'm Interested in Target</h4>
+                            <p>Target's commitment to innovation in retail and their focus on customer experience aligns perfectly with my business education and entrepreneurial background. Their internship programs in business management and sales would provide invaluable experience in a Fortune 500 environment.</p>
+                            <p>I'm particularly drawn to Target's leadership development programs and their emphasis on diversity and inclusion. The company's values of community engagement and social responsibility resonate with my own commitment to giving back, as demonstrated through my volunteer work with Free Bikes 4 Kidz.</p>
+                            
+                            <h4>My Qualifications</h4>
+                            <ul>
+                                <li><strong>Sales Experience:</strong> Generated over $15,000 in revenue through my powersports equipment business, demonstrating strong sales and negotiation skills</li>
+                                <li><strong>Leadership:</strong> Currently serving as an officer of Mountain Bikers of UMD, where I've secured funding and organized events for 100+ students</li>
+                                <li><strong>Customer Relations:</strong> Extensive experience in customer service through my ski instruction role and business ventures</li>
+                                <li><strong>Business Acumen:</strong> Proven track record in business operations, from inventory management to client coordination</li>
+                            </ul>
+                            
+                            <h4>Skill Alignment</h4>
+                            <p>My experience in sales presentations, team leadership, and business operations directly aligns with Target's needs for business management interns. My entrepreneurial background demonstrates initiative and problem-solving skills that would be valuable in Target's fast-paced retail environment.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="company-interest">
+                        <div class="company-header">
+                            <h3>3M Company</h3>
+                            <div class="company-contact">
+                                <p><strong>Address:</strong> 3M Center, St. Paul, MN 55144</p>
+                                <p><strong>Phone:</strong> (651) 733-1110</p>
+                                <p><strong>Website:</strong> <a href="https://www.3m.com" target="_blank">www.3m.com</a></p>
+                                <p><strong>Email:</strong> careers@mmm.com</p>
+                            </div>
+                        </div>
+                        <div class="interest-details">
+                            <h4>Why I'm Interested in 3M</h4>
+                            <p>3M's reputation for innovation and their diverse portfolio of products and services presents an exciting opportunity to work in a dynamic business environment. Their internship programs in business development and sales would allow me to apply my entrepreneurial skills in a corporate setting.</p>
+                            <p>I'm particularly interested in 3M's commitment to sustainability and their focus on developing solutions for global challenges. This aligns with my interest in business that creates positive impact, and I'm excited about the opportunity to contribute to 3M's mission of improving lives through innovation.</p>
+                            
+                            <h4>My Qualifications</h4>
+                            <ul>
+                                <li><strong>Technical Skills:</strong> Mechanical aptitude developed through equipment repair and refurbishment in my powersports business</li>
+                                <li><strong>Project Management:</strong> Experience managing complex projects from planning to execution, as demonstrated in my leadership roles</li>
+                                <li><strong>Communication:</strong> Strong presentation and interpersonal skills developed through sales presentations and teaching roles</li>
+                                <li><strong>Problem-Solving:</strong> Proven ability to identify opportunities and develop solutions, as shown in my entrepreneurial ventures</li>
+                            </ul>
+                            
+                            <h4>Skill Alignment</h4>
+                            <p>My combination of business education, hands-on mechanical experience, and leadership skills makes me well-suited for 3M's business development roles. My ability to work with diverse teams and manage complex projects would be valuable in 3M's collaborative, innovation-focused environment.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive Game Section -->
+        <section id="game" class="tab-content">
+            <div class="container">
+                <h2 class="section-title">Interactive Game</h2>
+                <div class="game-content">
+                    <div class="game-intro">
+                        <h3>Business Strategy Game</h3>
+                        <p>Test your business acumen with this interactive game! Make strategic decisions and see how they impact your virtual company's success.</p>
+                    </div>
+                    
+                    <div class="game-container">
+                        <div class="game-header">
+                            <h4>Virtual Business Simulator</h4>
+                            <div class="game-stats">
+                                <div class="stat-item">
+                                    <span class="stat-label">Revenue:</span>
+                                    <span class="stat-value" id="revenue">$100,000</span>
+                                </div>
+                                <div class="stat-item">
+                                    <span class="stat-label">Customers:</span>
+                                    <span class="stat-value" id="customers">100</span>
+                                </div>
+                                <div class="stat-item">
+                                    <span class="stat-label">Round:</span>
+                                    <span class="stat-value" id="round">1</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="game-scenario">
+                            <h5>Scenario: You're running a powersports equipment business. Choose your next move:</h5>
+                        </div>
+                        
+                        <div class="game-choices">
+                            <button class="choice-btn" onclick="makeChoice('invest')">
+                                <h6>Invest in Marketing</h6>
+                                <p>Spend $10,000 on advertising to attract more customers</p>
+                            </button>
+                            <button class="choice-btn" onclick="makeChoice('expand')">
+                                <h6>Expand Inventory</h6>
+                                <p>Purchase new equipment for $15,000 to increase product variety</p>
+                            </button>
+                            <button class="choice-btn" onclick="makeChoice('repair')">
+                                <h6>Improve Repair Services</h6>
+                                <p>Invest $8,000 in better tools and training for equipment repair</p>
+                            </button>
+                            <button class="choice-btn" onclick="makeChoice('network')">
+                                <h6>Build Network</h6>
+                                <p>Attend trade shows and networking events for $5,000</p>
+                            </button>
+                        </div>
+                        
+                        <div class="game-results" id="game-results">
+                            <h5>Results:</h5>
+                            <p id="result-text">Make a choice to see the outcome!</p>
+                        </div>
+                        
+                        <div class="game-controls">
+                            <button class="control-btn" onclick="resetGame()">Reset Game</button>
+                            <button class="control-btn" onclick="nextRound()">Next Round</button>
+                        </div>
+                    </div>
+                    
+                    <div class="game-instructions">
+                        <h4>How to Play:</h4>
+                        <ul>
+                            <li>Each choice will affect your revenue and customer base</li>
+                            <li>Some choices have immediate effects, others take time</li>
+                            <li>Balance short-term gains with long-term growth</li>
+                            <li>Try different strategies to see what works best!</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
